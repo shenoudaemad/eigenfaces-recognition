@@ -1,0 +1,42 @@
+{
+  "n_faces": 1288,
+  "n_people": 7,
+  "image": [
+    62,
+    47
+  ],
+  "n_components": 100,
+  "classifier": "1-NN in whitened PCA space",
+  "test_accuracy": 0.764,
+  "explained_variance_150": 0.9084,
+  "per_person_correct": {
+    "Ariel Sharon": [
+      15,
+      19
+    ],
+    "Colin Powell": [
+      45,
+      59
+    ],
+    "Donald Rumsfeld": [
+      18,
+      30
+    ],
+    "George W Bush": [
+      112,
+      133
+    ],
+    "Gerhard Schroeder": [
+      17,
+      27
+    ],
+    "Hugo Chavez": [
+      10,
+      18
+    ],
+    "Tony Blair": [
+      29,
+      36
+    ]
+  }
+}
